@@ -1,139 +1,310 @@
-# 🚀 Job Portal Rebuilt
+\# 🚀 Jobly - Modern Job Portal
 
-A modern Full Stack Job Portal built with **Next.js** that enables job seekers to discover opportunities and recruiters to manage job postings efficiently through a responsive and user-friendly interface.
 
-## 🌐 Live Demo
 
-**Website:** https://jobly-48q6.onrender.com/
+A modern full-stack Job Portal built using \*\*Next.js\*\* that allows users to register, log in, browse available jobs, and apply seamlessly.
 
----
 
-## ✨ Features
 
-- 🔐 Secure Authentication
-- 💼 Job Listings
-- 🔍 Search & Filter Jobs
-- 📝 Apply for Jobs
-- 🏢 Recruiter Dashboard
-- ➕ Create, Edit & Delete Job Posts
-- 📱 Fully Responsive Design
-- ⚡ Fast Performance
-- 🎨 Modern User Interface
+\---
 
----
 
-## 🛠️ Tech Stack
 
-### Frontend
-- Next.js
-- React.js
-- Tailwind CSS
-- JavaScript
+\## 🌐 Live Demo
 
-### Backend
-- Next.js API Routes
 
-### Database
-- MongoDB
 
-### Authentication
-- Clerk Authentication
+https://jobly-48q6.onrender.com/
 
-### Deployment
-- Render
 
----
 
-## 📂 Project Structure
+\---
+
+
+
+\# Features
+
+
+
+\- User Registration
+
+\- Secure Login Authentication
+
+\- JWT Authentication
+
+\- Browse Job Listings
+
+\- Apply for Jobs
+
+\- Dashboard
+
+\- Responsive UI
+
+\- REST API using Next.js API Routes
+
+
+
+\---
+
+
+
+\# Tech Stack
+
+
+
+\### Frontend
+
+
+
+\- Next.js
+
+\- React
+
+\- CSS
+
+
+
+\### Backend
+
+
+
+\- Next.js API Routes
+
+\- JWT
+
+\- bcryptjs
+
+
+
+\---
+
+
+
+\# Folder Structure
+
+
 
 ```
-app/
-components/
-lib/
-models/
+
+pages/
+
+│
+
+├── api/
+
+│   ├── auth/
+
+│   └── jobs/
+
+│
+
+├── auth/
+
+├── dashboard.js
+
+├── index.js
+
+│
+
 public/
+
 styles/
-utils/
-package.json
-README.md
+
 ```
 
----
 
-## 🚀 Getting Started
 
-### Clone the repository
+\---
+
+
+
+\# Installation
+
+
+
+Clone the repository
+
+
 
 ```bash
-git clone https://github.com/bankruptSoul/Job-Portal-Rebuilt.git
+
+git clone https://github.com/YOUR\_USERNAME/Jobly.git
+
 ```
 
-### Navigate to the project
+
+
+Move into the folder
+
+
 
 ```bash
-cd Job-Portal-Rebuilt
+
+cd Jobly
+
 ```
 
-### Install dependencies
+
+
+Install dependencies
+
+
 
 ```bash
+
 npm install
+
 ```
 
-### Configure Environment Variables
 
-Create a `.env.local` file and add:
+
+Start development server
+
+
+
+```bash
+
+npm run dev
+
+```
+
+
+
+Visit
+
+
+
+```
+
+http://localhost:3000
+
+```
+
+
+
+\---
+
+
+
+\# Environment Variables
+
+
+
+Create a `.env.local`
+
+
+
+Example
+
+
 
 ```env
-MONGODB_URI=
 
-CLERK_SECRET_KEY=
+JWT\_SECRET=your\_secret\_key
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-
-UPLOADTHING_SECRET=
-
-UPLOADTHING_APP_ID=
 ```
 
-### Start the development server
+
+
+\---
+
+
+
+\# Available Scripts
+
+
 
 ```bash
+
 npm run dev
-```
-
-Open:
 
 ```
-http://localhost:3000
+
+
+
+Development server
+
+
+
+```bash
+
+npm run build
+
 ```
 
----
 
-## 📸 Screenshots
 
-Add screenshots for:
+Production build
 
-- Home Page
-- Job Listings
-- Job Details
-- Recruiter Dashboard
-- Login Page
 
----
 
-## 🚀 Future Enhancements
+```bash
 
-- AI Resume Matching
-- Resume Builder
-- Email Notifications
-- Interview Scheduling
-- Saved Jobs
-- Admin Dashboard
-- Analytics & Reports
+npm run start
 
----
+```
 
-## 📄 License
 
-This project is licensed under the MIT License.
+
+Run production server
+
+
+
+\---
+
+
+
+\# Screenshots
+
+
+
+Add screenshots here.
+
+
+
+Example:
+
+
+
+```
+
+screenshots/
+
+├── homepage.png
+
+├── login.png
+
+├── dashboard.png
+
+```
+
+
+
+\---
+
+
+
+\# Future Improvements
+
+
+
+\- MongoDB Integration
+
+\- Resume Upload
+
+\- Company Profiles
+
+\- Admin Dashboard
+
+\- Email Notifications
+
+\- Search \& Filters
+
+\- Dark Mode
+
+\- Profile Management
+
+
+
+
+
